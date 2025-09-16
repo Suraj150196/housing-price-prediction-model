@@ -1,2 +1,17 @@
-# housing-price-prediction-model
-House Price Prediction using Machine Learning. This project predicts house prices based on features like area, bedrooms, and location. It uses algorithms such as Random Forest to build a model that accurately estimates real estate prices for new properties based on their attributes.
+# House Price Prediction
+
+## ✅ Project Overview
+This project predicts house prices using machine learning. It analyzes features such as area, number of bedrooms, and location to estimate real estate prices. The main algorithm used is **Random Forest Regressor** to provide accurate predictions.
+
+## 🚀 Features
+- Data preprocessing (handling missing values, encoding categorical features)
+- Exploratory Data Analysis (EDA)
+- Model training using Random Forest
+- Model evaluation using metrics like RMSE and R²
+- Predict house prices for new data
+
+## ⚡ How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/house-price-prediction.git
+
